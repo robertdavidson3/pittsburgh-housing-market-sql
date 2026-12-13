@@ -1,0 +1,41 @@
+# Python generated files
+__pycache__/
+*.pyc
+*.pyo
+
+# Python virtual environments
+.venv/
+venv/
+
+# Execution logs
+Logs/
+*.log
+
+# SQL Server database and backup files
+*.mdf
+*.ldf
+*.ndf
+*.bak
+
+# Credentials and environment variables
+.env
+.env.*
+!.env.example
+credentials.json
+secrets.json
+
+# Temporary files
+*.tmp
+*.temp
+~$*
+
+# Windows system files
+Thumbs.db
+desktop.ini
+
+# Power BI temporary files
+*.pbix.tmp
+
+# Development environment settings
+.vscode/
+.idea/
